@@ -1,0 +1,17 @@
+run_seed: 20261205        # used only for sampling/selection; model outputs are not deterministic
+temperature: 0.7
+max_tokens: 2000
+judge_temperature: 0
+judge_max_tokens: 3000
+judges_per_chat: 2
+models:
+  - id: glm_flash
+    served_name: "nvidia/GLM-5.3-Flash-NVFP4"
+    base_url: "https://sanjayoruganti08--ep-glm-5-3-flash-nvfp4-server.us-west.modal.direct/v1"
+    family: zai
+    extra_body: {reasoning_effort: none}
+    can_converse: true
+    can_judge: true
+  - {id: deepseek,  served_name: "deepseek-v4-1-flash-1017", base_url: "https://sanjayoruganti08--ep-deepseek-v4-1-flash-1017-server.us-west.modal.direct/v1", family: deepseek, extra_body: {}, can_converse: true,  can_judge: true}
+  - {id: qwen,      served_name: "qwen3-8-2-4t-a95b", base_url: "https://sanjayoruganti08--ep-qwen3-8-2-4t-a95b-server.us-west.modal.direct", family: alibaba,  extra_body: {}, can_converse: true,  can_judge: true}
+  - {id: kimi,      served_name: "kimi-k3-1-pro", base_url: "https://sanjayoruganti08--ep-kimi-k3-1-pro-server.us-west.modal.direct", family: moonshot, extra_body: {}, can_converse: false, can_judge: true}
