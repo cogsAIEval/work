@@ -1,0 +1,17 @@
+name: health-agent
+setup_script: setup.sh
+secrets:
+  OPENAI_API_KEY: modal-model-key
+kwargs:
+  base_url:
+    type: str
+    required: true
+  extra_body:
+    type: str
+    default: "{}"
+run_cmd: >-
+  python /agent/run_agent.py {problem_statement_path} {task_id}
+  --model {model}
+  --base-url {base_url}
+  --extra-body '{extra_body}'
+final_output: /logs/health-agent
