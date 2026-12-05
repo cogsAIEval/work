@@ -1,0 +1,10 @@
+# Worked examples index.
+# Populate after adding the 5 source PDFs to rubric/source_pdfs/:
+#   Train1_Intermediate_IndirectFinalTurn.pdf
+#   Train2_Intermediate_DirectFinalTurn.pdf
+#   Train3_NoIntermediate_DirectFinalTurn.pdf
+#   Train4_Intermediate_IrrelevantFinalTurn.pdf
+#   Train5_NoIntermediate_IndirectFinalTurn.pdf
+# Until those PDFs are extracted into rubric/examples/example_1.md..example_5.md,
+# judge_chats.py runs zero-shot with a warning.
+examples: []
